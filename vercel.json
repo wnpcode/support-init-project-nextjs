@@ -3,13 +3,6 @@
   "outputDirectory": ".next",
   "framework": "nextjs",
   "installCommand": "npm install",
-  "env": [
-    {
-      "key": "NEXT_PUBLIC_API_BASE_URL",
-      "description": "API base URL for authentication and data fetching",
-      "value": "https://api-reqruitment.tkilocal.biz.id"
-    }
-  ],
   "regions": ["sin1"],
   "headers": [
     {
