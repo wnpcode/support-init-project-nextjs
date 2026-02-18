@@ -34,6 +34,7 @@ export default function SignIn() {
       }
 
       const token =
+        data.jwt ||
         data.access_token ||
         data.token ||
         data.accessToken ||
