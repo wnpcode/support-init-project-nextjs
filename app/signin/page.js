@@ -16,17 +16,13 @@ export default function SignIn() {
     setLoading(true);
 
     try {
-      const API_BASE =
-        process.env.NEXT_PUBLIC_API_BASE_URL ||
-        "https://api-reqruitment.tkilocal.biz.id";
-      const res = await fetch(`${API_BASE}/auth/login`, {
+      // Use Next.js API route proxy to bypass CORS
+      const res = await fetch("/api/auth/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          Accept: "application/json",
         },
-        credentials: "include",
-        body: JSON.stringify({ username, password }),
+        body: JSON.stringify({ user_id: username, token: password }),
       });
 
       const data = await res.json().catch(() => ({}));
