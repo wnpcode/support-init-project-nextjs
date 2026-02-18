@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --primary:#0F62FE;
+  --accent:#00C7B7;
+  --muted:#F4F6F8;
+}
+
+html,body,#__next{
+  height:100%;
+}
+
+body {
+  @apply bg-muted font-sans;
+}
+
+.bg-muted { background-color: var(--muted); }
+.bg-primary { background-color: var(--primary); color: white; }
+
+/* Auth page small tweaks */
+.auth-card { background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(244,246,248,0.95)); }
+
+/* Sidebar animations */
+.sidebar-transition { transition: width 200ms ease, padding 200ms ease; }
+.sidebar-content { transition: opacity 180ms ease, transform 200ms ease; }
