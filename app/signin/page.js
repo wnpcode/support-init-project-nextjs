@@ -92,9 +92,7 @@ export default function SignIn() {
           Forgot?
         </a>
       </div>
-
       {error && <div className="text-sm text-red-600">{error}</div>}
-
       <button
         type="submit"
         disabled={loading}
